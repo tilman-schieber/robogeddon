@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <title>ONE-MAN ARMAGEDDON</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🪖</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="app"></div>
+
+  <div id="hud" class="hidden">
+    <div id="sector"><span class="label">SECTOR</span> <span id="sectorNum">1</span><span class="dim">/8</span><div id="routeTag"></div></div>
+    <div id="kills"><span class="label">KILLS</span> <span id="killNum">0</span><div id="score"><span id="scoreNum">0</span> <span class="label">PTS</span></div></div>
+    <div id="streak"></div>
+    <div id="hint"></div>
+    <div id="flash"></div>
+    <div id="progress"><div id="progressFill"></div><div id="progressText">01:15</div></div>
+    <div id="bossbar"><div id="bossName"></div><div class="bar"><div id="bossTrail"></div><div id="bossFill"></div><i style="left:33.3%"></i><i style="left:66.6%"></i></div><div id="bossPhase"></div></div>
+    <div id="hp">
+      <div id="hpTrail"></div><div id="hpFill"></div><div id="hpOver"></div>
+      <div id="hpText">100 / 100</div>
+    </div>
+    <button id="pauseBtn" title="Pause">❚❚</button>
+    <button id="ability" title="Airstrike (Space)"><div class="ring"></div><div class="ico">✈</div><div class="key">SPACE</div></button>
+    <div id="statline"></div>
+    <div id="heat"><div></div></div>
+    <div id="build"></div>
+    <div id="labels"></div>
+    <div id="floaters"></div>
+    <div id="callout"></div>
+  </div>
+
+  <div id="menu" class="overlay show">
+    <div class="title">ONE-MAN<br><span>ARMAGEDDON</span></div>
+    <div class="hazard"></div>
+    <div class="tagline">ONE SOLDIER. ONE HIGHWAY. EVERY ROBOT EVER BUILT.</div>
+    <div class="ads">
+      <span class="ad">PLAY ONLINE WITH 10 BILLION PLAYERS!*</span>
+      <span class="ad y">99% OF PLAYERS FAIL SECTOR 3!</span>
+    </div>
+    <div class="fine">*There are no other players. It's just you. That's the whole point.</div>
+    <div class="metaline" id="menuMeta"></div>
+    <button class="btn" id="startBtn">DEPLOY</button>
+    <div class="controls">MOUSE · DRAG · ← → / A D &nbsp;—&nbsp; aim by moving, the rifle fires itself &nbsp;·&nbsp; ESC pause</div>
+    <div class="settings"><button class="mini" data-set="sfx"></button><button class="mini" data-set="music"></button><button class="mini" id="resetBtn">RESET PROGRESS</button></div>
+  </div>
+
+  <div id="pause" class="overlay">
+    <div class="title small">PAUSED</div>
+    <div class="hazard"></div>
+    <div class="fine">The robots are politely waiting.</div>
+    <button class="btn" id="resumeBtn">RESUME</button>
+    <div class="settings"><button class="mini" data-set="sfx"></button><button class="mini" data-set="music"></button><button class="mini" id="abandonBtn">ABANDON RUN</button></div>
+  </div>
+
+  <div id="supply" class="overlay">
+    <div class="title small">SUPPLY<br><span>DROP</span></div>
+    <div class="hazard"></div>
+    <div class="stats" id="supplySummary"></div>
+    <div class="cards" id="cards"></div>
+    <div class="intel" id="supplyIntel"></div>
+    <div class="slots" id="supplySlots"></div>
+    <button class="mini" id="rerollBtn">🎲 REROLL</button>
+  </div>
+
+  <div id="route" class="overlay">
+    <div class="title small">CHOOSE<br><span>YOUR ROUTE</span></div>
+    <div class="hazard"></div>
+    <div class="stats" id="routeInfo"></div>
+    <div class="cards" id="routeCards"></div>
+  </div>
+
+  <div id="dead" class="overlay">
+    <div class="title small" id="deadTitle">MISSION<br><span>FAILED</span></div>
+    <div class="hazard"></div>
+    <div class="stats" id="deadStats"></div>
+    <button class="btn" id="retryBtn">REDEPLOY</button>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
