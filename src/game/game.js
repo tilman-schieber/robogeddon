@@ -22,7 +22,7 @@ const SECTOR_LINES = ['THE ROBOTS ARE COMING', 'THEY DOWNLOADED YOUR LOCATION', 
 const GATE_TIMES = [14, 34, 54];
 const AIM_MAX = 0.06;
 // kill streaks (kills with < STREAK_GAP s between them): count, callout, sting tier
-const STREAKS = [[10, 'RAMPAGE'], [25, 'SCRAPSTORM'], [50, 'UNSTOPPABLE'], [100, 'ROBOCALYPSE'], [200, 'ONE-MAN ARMAGEDDON']];
+const STREAKS = [[10, 'RAMPAGE'], [25, 'SCRAPSTORM'], [50, 'UNSTOPPABLE'], [100, 'ROBOCALYPSE'], [200, 'ROBOGEDDON']];
 const STREAK_GAP = 1.6;
 // elite robots: HP ×, score ×, glow colour per affix
 const ELITE = { hp: 2.6, score: 4, charge: 0.2, types: ['walker', 'scout', 'shieldbot', 'mortar', 'loader', 'carrier', 'bomber', 'hopper', 'glitch', 'repair'] };

@@ -1,4 +1,4 @@
-# ONE-MAN ARMAGEDDON — Design Concept
+# ROBOGEDDON — Design Concept
 
 *A lone soldier, a highway, and every robot ever built.*
 Working title. Over-the-top tone, fake-mobile-ad parody framing, low-poly procedural 3D (Three.js).
@@ -187,6 +187,6 @@ After each supply drop the player picks the next sector's route from three: one 
 7. ✅ Audio, polish, juice
    - `src/music.js`: procedural step-sequencer soundtrack (menu / calm / battle with 3 intensity tiers / boss), switches on bar lines, muffles while paused
    - SFX + music toggles (`localStorage.omaAudio`), M mutes all, Esc/P pause (auto-pause on tab switch), reset progress
-   - Kill streaks (10/25/50/100/200 → RAMPAGE … ONE-MAN ARMAGEDDON, bonus score), live score counter, brass casings,
+   - Kill streaks (10/25/50/100/200 → RAMPAGE … ROBOGEDDON, bonus score), live score counter, brass casings,
      hit knockback, slow-mo on loader/boss kills, low-HP pulse + heartbeat, gate pickup flash, first-run hints in sector 1
 8. Deploy + portfolio entry
